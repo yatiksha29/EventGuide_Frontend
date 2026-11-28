@@ -69,7 +69,7 @@ function Vendor_Regis() {
     }
 
     try {
-      const response = await fetch(`${url}/find`, {
+      const response = await fetch(`${url}/Vendor/find`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -125,7 +125,7 @@ function Vendor_Regis() {
     }
 
     try {
-      const response = await fetch(`${url}/signup`, {
+      const response = await fetch(`${url}/Vendor/signup`, {
         method: "POST",
         body: createFormData(),
       });
@@ -153,7 +153,7 @@ function Vendor_Regis() {
     }
 
     try {
-      const response = await fetch(`${url}/update`, {
+      const response = await fetch(`${url}/Vendor/update`, {
         method: "POST",
         body: createFormData(),
       });
